@@ -1,0 +1,12 @@
+# Datos y Archivos generados
+*.csv
+*.parquet
+*.db
+
+# Carpetas de Airflow/Docker
+logs/
+plugins/
+
+# Cosas de Python (si usaras)
+.venv/
+__pycache__/
